@@ -1,0 +1,9 @@
+/* App.css – component-specific overrides (mostly handled in index.css) */
+
+/* Locked card state */
+.card--locked {
+  opacity: 0.5;
+  pointer-events: none;
+  filter: grayscale(0.3);
+  transition: opacity 0.4s ease, filter 0.4s ease;
+}
